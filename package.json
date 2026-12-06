@@ -1,0 +1,27 @@
+{
+  "name": "flui-template-sveltekit-3",
+  "version": "1.0.0",
+  "private": true,
+  "imports": {
+    "#lib": "./src/lib",
+    "#lib/*": "./src/lib/*"
+  },
+  "description": "Flui demo application — SvelteKit 3 template with OpenAPI",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare": "svelte-kit sync || echo \"\"",
+    "check": "svelte-kit sync && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^6.0.6",
+    "@sveltejs/kit": "^3.5.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/node": "^24.19.4",
+    "svelte": "^5.60.2",
+    "typescript": "^6.0.0",
+    "vite": "^8.4.1"
+  }
+}
